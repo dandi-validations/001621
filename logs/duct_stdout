@@ -1,0 +1,125 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001621 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b433-5/sub-b433-5_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b433-5/sub-b433-5_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-0/sub-b490-0_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-0/sub-b490-0_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-1/sub-b490-1_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-2/sub-b490-2_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-2/sub-b490-2_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-3/sub-b490-3_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-3/sub-b490-3_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b522-3/sub-b522-3_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b534-0-/sub-b534-0-_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b535-0/sub-b535-0_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b553-1/sub-b553-1_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b553-1/sub-b553-1_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-1-/sub-b596-1-_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-1-/sub-b596-1-_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b433-5/sub-b433-5_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b522-3/sub-b522-3_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b522-3/sub-b522-3_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-0/sub-b490-0_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-0/sub-b490-0_ses-DRH 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-3/sub-b490-3_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-3/sub-b490-3_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-1-/sub-b596-1-_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-7-/sub-b596-7-_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-7-/sub-b596-7-_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b597-6/sub-b597-6_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-1/sub-b596-1_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b597-6/sub-b597-6_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b433-5/sub-b433-5_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-1/sub-b490-1_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b522-3/sub-b522-3_ses-Sciatic 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b535-0/sub-b535-0_ses-Sciatic 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b535-7/sub-b535-7_ses-Sural 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b535-7/sub-b535-7_ses-Sural 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b545-0/sub-b545-0_ses-Sural 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b545-0/sub-b545-0_ses-Sural 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b545-0/sub-b545-0_ses-Sural 3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b485-5/sub-b485-5_ses-Sural 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b485-5/sub-b485-5_ses-Sural 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b485-5/sub-b485-5_ses-Sural 3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b597-4/sub-b597-4_ses-Sural 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b597-4/sub-b597-4_ses-Sural 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b597-4/sub-b597-4_ses-Sural 3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-2/sub-b539-2_ses-Sural 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-2/sub-b539-2_ses-Sural 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-2/sub-b539-2_ses-Sural 3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-0/sub-b539-0_ses-Sural 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-0/sub-b539-0_ses-Sural 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-0/sub-b539-0_ses-Sural 3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-1/sub-b539-1_ses-Sural 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-1/sub-b539-1_ses-Sural 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-1/sub-b539-1_ses-Sural 3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-6/sub-b539-6_ses-Sural 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-6/sub-b539-6_ses-Sural 2.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b539-6/sub-b539-6_ses-Sural 3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-6/sub-b596-6_ses-SpinalCord 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b490-0/sub-b490-0_ses-SpinalCord 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b597-6/sub-b597-6_ses-SpinalCord 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-0/sub-b596-0_ses-SpinalCord 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b433-5/sub-b433-5_ses-SpinalCord 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b596-7/sub-b596-7_ses-SpinalCord 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KI/sub-KI_ses-IEFD 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KI/sub-KI_ses-IEFD 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KI/sub-KI_ses-IEFD 4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KI/sub-KI_ses-IEFD 5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KO/sub-KO_ses-IEFD 2_obj-r4kaq0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KI/sub-KI_ses-IEFD 3_obj-16qibz9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b707-4/sub-b707-4_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b707-4/sub-b707-4_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b661-10/sub-b661-10_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b661-10/sub-b661-10_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b732-0/sub-b732-0_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b732-0/sub-b732-0_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b548-2/sub-b548-2_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b548-2/sub-b548-2_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b732-2/sub-b732-2_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b732-2/sub-b732-2_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b601-1/sub-b601-1_ses-DRG 1H9 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-b601-1/sub-b601-1_ses-DRG 1H9 2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-Western-Blots/sub-Western-Blots_ses-CreValidation_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KO/sub-KO_ses-IEFD 2_obj-nfif6m_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KO/sub-KO_ses-IEFD 1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KO/sub-KO_ses-IEFD 2_obj-3mehpf_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-KO/sub-KO_ses-IEFD 2_obj-1l5tncd_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001621/sub-MouseIDs/sub-MouseIDs_ses-Spreadsheet_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 86)
+Registered 86 of 86 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001621 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001621/001621/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001621/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
