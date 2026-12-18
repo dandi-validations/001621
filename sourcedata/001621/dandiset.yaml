@@ -1,0 +1,40 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.10/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: McLoughlin, Hayley (2025) Establishing Sensory Neurons as Therapeutic Targets
+  in Peripheral Neuropathy Driven by Polyglutamine Expanded ATXN3 (Version draft)
+  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001621/draft
+contributor:
+- affiliation: []
+  email: hayleymc@umich.edu
+  includeInCitation: true
+  name: McLoughlin, Hayley
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2025-10-06T17:46:55.595727+00:00'
+description: Raw image files of peripheral neuropathology in SCA3 mouse models and
+  Cre model validation studies. These data were acquired using basic light microscopy,
+  immunofluorescence confocal microscopy, and Western Blots.
+ethicsApproval: []
+id: DANDI:001621/draft
+identifier: DANDI:001621
+license:
+- spdx:CC0-1.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001621/versions/draft/assets/
+name: Establishing Sensory Neurons as Therapeutic Targets in Peripheral Neuropathy
+  Driven by Polyglutamine Expanded ATXN3
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.10
+url: https://dandiarchive.org/dandiset/001621/draft
+version: draft
+wasGeneratedBy: []
