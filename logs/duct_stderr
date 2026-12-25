@@ -1,0 +1,118 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-25 14:19:43,519 [    INFO] Validating 86 files
+2026-12-25 14:19:53,307 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:19:53,582 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:19:53,641 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:19:54,044 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:19:54,189 [    INFO] [1/86] sub-b596-1/sub-b596-1_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:19:54,202 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:19:54,277 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:19:54,463 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:19:54,483 [    INFO] [2/86] sub-b596-7-/sub-b596-7-_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:19:54,515 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-25 14:19:54,613 [    INFO] [3/86] sub-b596-7-/sub-b596-7-_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:19:54,955 [    INFO] [4/86] sub-b535-7/sub-b535-7_ses-Sural 1_ophys.nwb: 4 issues
+2026-12-25 14:19:55,118 [    INFO] [5/86] sub-b535-7/sub-b535-7_ses-Sural 2_ophys.nwb: 4 issues
+2026-12-25 14:19:55,158 [    INFO] [6/86] sub-b535-0/sub-b535-0_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:19:55,297 [    INFO] [7/86] sub-b535-0/sub-b535-0_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:19:55,515 [    INFO] [8/86] sub-b732-0/sub-b732-0_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:19:56,957 [    INFO] [9/86] sub-b732-0/sub-b732-0_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:19:57,400 [    INFO] [10/86] sub-MouseIDs/sub-MouseIDs_ses-Spreadsheet_ophys.nwb: 3 issues
+2026-12-25 14:19:57,571 [    INFO] [11/86] sub-b485-5/sub-b485-5_ses-Sural 1_ophys.nwb: 4 issues
+2026-12-25 14:19:58,003 [    INFO] [12/86] sub-b485-5/sub-b485-5_ses-Sural 3_ophys.nwb: 4 issues
+2026-12-25 14:19:58,045 [    INFO] [13/86] sub-b485-5/sub-b485-5_ses-Sural 2_ophys.nwb: 4 issues
+2026-12-25 14:19:58,225 [    INFO] [14/86] sub-b548-2/sub-b548-2_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:19:58,282 [    INFO] [15/86] sub-b548-2/sub-b548-2_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:19:58,312 [    INFO] [16/86] sub-b490-0/sub-b490-0_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:19:59,687 [    INFO] [17/86] sub-b490-0/sub-b490-0_ses-DRH 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:00,537 [    INFO] [18/86] sub-b490-0/sub-b490-0_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:00,807 [    INFO] [19/86] sub-b490-0/sub-b490-0_ses-SpinalCord 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:00,884 [    INFO] [20/86] sub-b490-0/sub-b490-0_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:00,975 [    INFO] [21/86] sub-b601-1/sub-b601-1_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:00,976 [    INFO] [22/86] sub-b601-1/sub-b601-1_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:01,101 [    INFO] [23/86] sub-b490-3/sub-b490-3_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:01,363 [    INFO] [24/86] sub-b490-3/sub-b490-3_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:02,519 [    INFO] [25/86] sub-b490-3/sub-b490-3_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:03,324 [    INFO] [26/86] sub-b490-3/sub-b490-3_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:03,571 [    INFO] [27/86] sub-b732-2/sub-b732-2_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:03,768 [    INFO] [28/86] sub-b732-2/sub-b732-2_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:03,848 [    INFO] [29/86] sub-b553-1/sub-b553-1_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:03,954 [    INFO] [30/86] sub-b597-4/sub-b597-4_ses-Sural 3_ophys.nwb: 4 issues
+2026-12-25 14:20:03,990 [    INFO] [31/86] sub-b553-1/sub-b553-1_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:04,022 [    INFO] [32/86] sub-b597-4/sub-b597-4_ses-Sural 2_ophys.nwb: 4 issues
+2026-12-25 14:20:05,370 [    INFO] [33/86] sub-b597-4/sub-b597-4_ses-Sural 1_ophys.nwb: 4 issues
+2026-12-25 14:20:06,056 [    INFO] [34/86] sub-b539-6/sub-b539-6_ses-Sural 3_ophys.nwb: 4 issues
+2026-12-25 14:20:06,194 [    INFO] [35/86] sub-b539-6/sub-b539-6_ses-Sural 2.nwb: OK
+2026-12-25 14:20:06,544 [    INFO] [36/86] sub-b539-6/sub-b539-6_ses-Sural 1_ophys.nwb: 4 issues
+2026-12-25 14:20:07,048 [    INFO] [37/86] sub-b490-1/sub-b490-1_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:07,117 [    INFO] [38/86] sub-b539-1/sub-b539-1_ses-Sural 1_ophys.nwb: 4 issues
+2026-12-25 14:20:07,170 [    INFO] [39/86] sub-b539-1/sub-b539-1_ses-Sural 2_ophys.nwb: 4 issues
+2026-12-25 14:20:07,361 [    INFO] [40/86] sub-b539-1/sub-b539-1_ses-Sural 3_ophys.nwb: 4 issues
+2026-12-25 14:20:08,306 [    INFO] [41/86] sub-b490-1/sub-b490-1_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:09,050 [    INFO] [42/86] sub-b707-4/sub-b707-4_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:09,489 [    INFO] [43/86] sub-KO/sub-KO_ses-IEFD 2_obj-nfif6m_ophys.nwb: 4 issues
+2026-12-25 14:20:09,509 [    INFO] [44/86] sub-b707-4/sub-b707-4_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:09,987 [    INFO] [45/86] sub-KO/sub-KO_ses-IEFD 2_obj-1l5tncd_ophys.nwb: 4 issues
+2026-12-25 14:20:10,265 [    INFO] [46/86] sub-KO/sub-KO_ses-IEFD 1_ophys.nwb: 4 issues
+2026-12-25 14:20:10,282 [    INFO] [47/86] sub-KO/sub-KO_ses-IEFD 2_obj-r4kaq0_ophys.nwb: 4 issues
+2026-12-25 14:20:10,704 [    INFO] [48/86] sub-KO/sub-KO_ses-IEFD 2_obj-3mehpf_ophys.nwb: 4 issues
+2026-12-25 14:20:11,195 [    INFO] [49/86] sub-KI/sub-KI_ses-IEFD 2_ophys.nwb: 3 issues
+2026-12-25 14:20:11,966 [    INFO] [50/86] sub-KI/sub-KI_ses-IEFD 3_obj-16qibz9_ophys.nwb: 3 issues
+2026-12-25 14:20:12,338 [    INFO] [51/86] sub-KI/sub-KI_ses-IEFD 5_ophys.nwb: 4 issues
+2026-12-25 14:20:12,611 [    INFO] [52/86] sub-KI/sub-KI_ses-IEFD 4_ophys.nwb: 4 issues
+2026-12-25 14:20:13,016 [    INFO] [53/86] sub-KI/sub-KI_ses-IEFD 1_ophys.nwb: 3 issues
+2026-12-25 14:20:13,299 [    INFO] [54/86] sub-b490-2/sub-b490-2_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:13,468 [    INFO] [55/86] sub-b596-7/sub-b596-7_ses-SpinalCord 1H9 1_ophys.nwb: 4 issues
+2026-12-25 14:20:13,609 [    INFO] [56/86] sub-b490-2/sub-b490-2_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:13,986 [    INFO] [57/86] sub-b596-1-/sub-b596-1-_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:14,880 [    INFO] [58/86] sub-b596-1-/sub-b596-1-_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:15,244 [    INFO] [59/86] sub-b596-1-/sub-b596-1-_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:15,707 [    INFO] [60/86] sub-b596-6/sub-b596-6_ses-SpinalCord 1H9 1_ophys.nwb: 4 issues
+2026-12-25 14:20:15,942 [    INFO] [61/86] sub-b539-0/sub-b539-0_ses-Sural 1_ophys.nwb: 4 issues
+2026-12-25 14:20:16,303 [    INFO] [62/86] sub-b596-0/sub-b596-0_ses-SpinalCord 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:16,384 [    INFO] [63/86] sub-b539-0/sub-b539-0_ses-Sural 3_ophys.nwb: 4 issues
+2026-12-25 14:20:16,441 [    INFO] [64/86] sub-b539-0/sub-b539-0_ses-Sural 2_ophys.nwb: 4 issues
+2026-12-25 14:20:17,220 [    INFO] [65/86] sub-b597-6/sub-b597-6_ses-SpinalCord 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:17,659 [    INFO] [66/86] sub-b597-6/sub-b597-6_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:18,069 [    INFO] [67/86] sub-b597-6/sub-b597-6_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:18,757 [    INFO] [68/86] sub-b661-10/sub-b661-10_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:18,850 [    INFO] [69/86] sub-b661-10/sub-b661-10_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:19,422 [    INFO] [70/86] sub-b433-5/sub-b433-5_ses-SpinalCord 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:19,592 [    INFO] [71/86] sub-b433-5/sub-b433-5_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:19,604 [    INFO] [72/86] sub-b433-5/sub-b433-5_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:20,195 [    INFO] [73/86] sub-b433-5/sub-b433-5_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:20,910 [    INFO] [74/86] sub-b433-5/sub-b433-5_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:21,056 [    INFO] [75/86] sub-b545-0/sub-b545-0_ses-Sural 1_ophys.nwb: 4 issues
+2026-12-25 14:20:21,596 [    INFO] [76/86] sub-b545-0/sub-b545-0_ses-Sural 2_ophys.nwb: 4 issues
+2026-12-25 14:20:21,666 [    INFO] [77/86] sub-b545-0/sub-b545-0_ses-Sural 3_ophys.nwb: 4 issues
+2026-12-25 14:20:22,275 [    INFO] [78/86] sub-b522-3/sub-b522-3_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:22,817 [    INFO] [79/86] sub-b522-3/sub-b522-3_ses-DRG 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:22,901 [    INFO] [80/86] sub-b522-3/sub-b522-3_ses-Sciatic 1H9 2_ophys.nwb: 3 issues
+2026-12-25 14:20:23,430 [    INFO] [81/86] sub-b522-3/sub-b522-3_ses-DRG 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:23,654 [    INFO] [82/86] sub-b539-2/sub-b539-2_ses-Sural 1_ophys.nwb: 4 issues
+2026-12-25 14:20:23,867 [    INFO] [83/86] sub-b539-2/sub-b539-2_ses-Sural 2_ophys.nwb: 4 issues
+2026-12-25 14:20:24,481 [    INFO] [84/86] sub-b534-0-/sub-b534-0-_ses-Sciatic 1H9 1_ophys.nwb: 3 issues
+2026-12-25 14:20:24,525 [    INFO] [85/86] sub-b539-2/sub-b539-2_ses-Sural 3_ophys.nwb: 4 issues
+2026-12-25 14:20:25,074 [    INFO] [86/86] sub-Western-Blots/sub-Western-Blots_ses-CreValidation_ophys.nwb: 3 issues
+2026-12-25 14:20:26,664 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 372
+By severity:
+  WARNING: 286
+  INFO: 86
+By validator:
+  nwbinspector: 286
+  dandi: 86
+By standard:
+  N/A: 286
+  DANDI-LAYOUT: 86
+2026-12-25 14:20:26,665 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.19.41Z-3844.log
+2026-12-25 14:20:27,557 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.25-14.20.27Z-23987.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
